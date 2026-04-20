@@ -1,7 +1,73 @@
-venv/
-__pycache__/
+# ── Environment & Secrets ─────────────────────────────────────────────────────
 .env
-mlruns/
-*.csv
+.env.*
+*.env
+secrets.json
+credentials.json
+service_account.json
+*.pem
+*.key
+
+# ── Python ────────────────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-log.txt
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── ML Artifacts (large binaries — not suited for git) ───────────────────────
 *.pkl
+*.joblib
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+data/processed/
+mlruns/
 mlflow.db
+notebooks/mlruns/
+notebooks/mlflow.db
+optuna_study.pkl
+
+# ── Data Files ────────────────────────────────────────────────────────────────
+*.csv
+*.parquet
+*.feather
+*.json.gz
+data/raw/
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+.docker/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs & Temp ───────────────────────────────────────────────────────────────
+*.log
+logs/
+tmp/
+temp/
+.cache/
