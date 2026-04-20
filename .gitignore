@@ -4,3 +4,4 @@ __pycache__/
 mlruns/
 *.csv
 *.pkl
+mlflow.db
